@@ -1,0 +1,1 @@
+![first](https://github.com/sulochanamulpuri/CS5551_sulochanaMulpuri1_labassignments/blob/master/documentation/1st.png)
