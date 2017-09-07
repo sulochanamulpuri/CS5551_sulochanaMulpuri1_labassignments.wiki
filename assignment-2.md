@@ -10,8 +10,11 @@ UMKC Student ID: 16251248
 ![1st](https://github.com/sulochanamulpuri/CS5551_sulochanaMulpuri1_labassignments/blob/master/documentation/assignment3.PNG)
 
 wireframe login page
-https://github.com/sulochanamulpuri/CS5551_sulochanaMulpuri1_labassignments/blob/master/documentation/Capture.PNG
+![ss](https://github.com/sulochanamulpuri/CS5551_sulochanaMulpuri1_labassignments/blob/master/documentation/Capture.PNG)
 
 wireframe registration page
+![3rd](https://github.com/sulochanamulpuri/CS5551_sulochanaMulpuri1_labassignments/blob/master/documentation/assignment22.PNG)
 
+wireframe home page
+![4th](https://github.com/sulochanamulpuri/CS5551_sulochanaMulpuri1_labassignments/blob/master/documentation/Capture3.PNG)
 
