@@ -23,6 +23,15 @@ wireframe home page
 •	On clicking login, it navigates to home page.
 Hint: Use Local Storage to store the details of the users.
 •	On clicking Main, navigate to Main page.
+![1st](https://github.com/sulochanamulpuri/CS5551_sulochanaMulpuri1_labassignments/blob/master/documentation/1stt.PNG)
+
+
+
+
+
+After that press register,the following screenshot will be displayed
+
+
 
 
 
