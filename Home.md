@@ -1,4 +1,5 @@
 Welcome to the CS5551_sulochanaMulpuri1_labassignments wiki!
 First of all open https://creately.com/ and create account then select Get more objects then to UML,select New,then created a uml class diagram using the problem statement for hospital management system.Create github account,then create a new repository.download the github desktop and sign in with github credentials,then click on clone repository and paste the url.In the local desktop create source and documentation files and keep the data in that files.write summary and commit to master and then push origin.
 Create a zenhub account then Add zenhub to github,then add issues and give milestones,go to the reports and select burndown chart and select the issues and assign some estimate,then again go to reports, a chart will be created.Place the reports in local documentation folder and commit to master,then open wiki in github and summarizes the points.
-(https://github.com/sulochanamulpuri/CS5551_sulochanaMulpuri1_labassignments/blob/master/documentation/1st.png)
+
+<img src="https://github.com/sulochanamulpuri/CS5551_sulochanaMulpuri1_labassignments/blob/master/documentation/1st.png"
