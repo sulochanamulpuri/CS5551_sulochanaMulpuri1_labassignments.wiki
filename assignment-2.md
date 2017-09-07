@@ -18,3 +18,11 @@ wireframe registration page
 wireframe home page
 ![4th](https://github.com/sulochanamulpuri/CS5551_sulochanaMulpuri1_labassignments/blob/master/documentation/Capture3.PNG)
 
+2.Create 2 buttons login, register. 
+•	On clicking register button, page needs to transition to register page. 
+•	On clicking login, it navigates to home page.
+Hint: Use Local Storage to store the details of the users.
+•	On clicking Main, navigate to Main page.
+
+
+
