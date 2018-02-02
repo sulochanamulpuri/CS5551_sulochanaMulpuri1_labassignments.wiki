@@ -28,7 +28,7 @@ _Input and Output:_
 given input as sulochana as it is against the rules mentioned above it will print invalid password.
 ![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab1/documentation/first.PNG)
 
-
+given input as  according to the rules then it will print valid password
 ![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab1/documentation/second.PNG)
 
 
