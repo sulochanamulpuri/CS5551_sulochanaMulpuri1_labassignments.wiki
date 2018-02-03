@@ -85,32 +85,29 @@ stackoverflow
 _Objective_:Need to implement a python program which finds the triplets whose sum will be zero.
 
 _Features_:
-For any web application login, the user password need to be validated against database rules.
-a)The password length should be in range 6-16 characters
-b)Should have atleast one number
-c)Should have atleast  one special character in [$@!*]
-d)Should have atleast  one lowercase and atleast  one uppercase character
+to find the numbers of three or triplets whose sum is 0.
 
 _Configuration_:  Pycharm , python 3.6.4
 
 _Input and Output:_
 
-given input as sulochana as it is against the rules mentioned above it will print invalid password.
-![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab1/documentation/first.PNG)
+it will take the input 
+Enter in a list: 1 3 6 2 -1 2 8 -2 9
+triplets whose sum is zero is 3 -1 -2
 
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab1/documentation/nineth.PNG)
 
-![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab1/documentation/second.PNG)
 
 
 _Code snippet:_
 
-I have imported re function(regular expression) and used while loop to go through the password and check it against rules using search function of having password length between 6 and 16 e.t.c ,which are mentioned in the features above.If it is not having any of the above rules it will print invalid password.
+i have used for loop to do that ,i just used three loops in which one element is summed with all the elements  and found out the triplets whose sum is zero,and i have taken input from user using int(x) for x in input() for taking numbers as input from the user. 
 
-![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab1/documentation/third.PNG)
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab1/documentation/tenth.PNG)
 
 
 References:
-stackoverflow
+geekforcodes
 
 **Task 4**
 
