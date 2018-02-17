@@ -45,41 +45,61 @@ stackoverflow
 
 **Task 2**
 
-_Objective_:Need to implement a python program which will ask user to enter a sentence and finds out the longest,middle,reverse of a sentence.
-
-_Features_:Pythonfunction that accepts a sentence of words from user and display the following:
-a)Middle word
-b)Longest word in the sentence
-c)Reverse all the words in sentence 
-
-_Configuration_:  Pycharm , python 3.6.4
+_Objective_:
+With any given number n,  In any mobile , there is contact list. Create a list of contacts and then prompt the user to do the following:
+ a)Display contact by name 
+b)Display contact by number
+c)Edit contact by name
+ d)Exit 
 
 _Input and Output:_
 
-given input as hello i am sulochana,it will print 
-The longest word is sulochana
-The reverse of a sentence is olleh i ma anahcolus
-The middle of a sentence is i am
+Number of contacts : 2
+Enter name sulochana
+Enter number 75367484992
+Enter email xczxkjxk@gmail.com
+Enter name suloc
+Enter number ijlks
+Enter email jakhalssax
+[{'name': 'sulochana', 'number': '75367484992', 'email': 'xczxkjxk@gmail.com'}, {'name': 'suloc', 'number': 'ijlks', 'email': 'jakhalssax'}]
+a)Display contact by name 
+b)Display contact by number 
+c)Edit contact by name 
+d)Exit:
+ a
+Enter the name: sulochana
+{'name': 'sulochana', 'number': '75367484992', 'email': 'xczxkjxk@gmail.com'}
+a)Display contact by name 
+b)Display contact by number 
+c)Edit contact by name 
+d)Exit: 
+c
+Enter the name: sulochana
+Enter the number: 62826483
+[{'name': 'sulochana', 'number': 62826483, 'email': 'xczxkjxk@gmail.com'}, {'name': 'suloc', 'number': 'ijlks', 'email': 'jakhalssax'}]
+a)Display contact by name 
+b)Display contact by number 
+c)Edit contact by name 
+d)Exit:
+d
+Process finished with exit code 0
 
 ![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab1/documentation/2nd1.PNG)
 
-given input as hello i am sulochana rani
-The longest word is sulochana
-The reverse of a sentence is olleh i ma anahcolus inar 
-The middle of a sentence is am
-
-![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab1/documentation/2nd2.PNG)
-
-
 _Code snippet:_
 
-I have taken input from the user using input function ,and for the longest word i have created an variable longest and i have divided the sentence into words and found the length of every word and compared with each other and found the longest word ,for the reverse just reversed the list[::-1].For the middle word if the sentence have even number of word the the middle word will be 2 words in the middle ,if it  is odd the middle word will be displayed.
+I have used two lists contacts and dummy list and used a function choice where user can select choice a)Display contact by name \nb)Display contact by number \nc)Edit contact by name \nd)Exit:\n
+
+in choice a i have used for loop to go through the contacts and print the name according to name.
+in choice b i have used for loop to go through the contacts and print the name according to number.
+in c i used for loop to go through the index of the contact where i want to edit my number and printed.
+in d it is exit to get out.
 
 ![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab1/documentation/2nd3.PNG)
 
 
 References:
-stackoverflow
+w3
 
 **Task 3**
 
